@@ -1,0 +1,28 @@
+# Trading Bots - Wymagane biblioteki
+
+# Ogólne
+pandas>=2.0.0
+numpy>=1.24.0
+python-dateutil>=2.8.2
+
+# Wskaźniki techniczne
+ta>=0.11.0
+
+# API dla kryptowalut
+ccxt>=4.1.0
+
+# API dla akcji
+alpaca-trade-api>=3.0.0
+alpaca-py>=0.12.0
+
+# Backtesting (opcjonalnie)
+backtrader>=1.9.78
+matplotlib>=3.7.0
+
+# Monitoring i logi
+requests>=2.31.0
+
+# Dashboard (opcjonalnie - tylko jeśli używasz dashboard.py)
+flask>=3.0.0
+
+# SMTP dla email alertów (built-in w Python - nie trzeba instalować)
